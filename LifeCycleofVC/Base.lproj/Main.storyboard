@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Squ-kn-VMz">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--LifeCycle of VC-->
+        <scene sceneID="AOU-sh-MuE">
+            <objects>
+                <viewController title="LifeCycle of VC" id="sqQ-wr-MZb" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" title="LifeCycle of VC" id="hgm-SQ-U6x">
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="6Pl-WP-qEl">
+                            <connections>
+                                <segue destination="4IY-hY-Waj" kind="show" id="as6-td-tum"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="tAi-QX-ON3" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="57.251908396946561" y="14.788732394366198"/>
+        </scene>
+        <!--Second View Controller-->
+        <scene sceneID="FtY-sh-5JR">
+            <objects>
+                <viewController title="Second View Controller" id="4IY-hY-Waj" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Me7-tA-gv6">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="oZa-3Y-pTg"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="uzY-c8-Whn"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="zD1-mj-nUk" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="908" y="15"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="aKJ-U6-uRt">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="Squ-kn-VMz" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="XDN-gW-SCC">
+                        <rect key="frame" x="0.0" y="118" width="393" height="96"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="sqQ-wr-MZb" kind="relationship" relationship="rootViewController" id="iva-En-odD"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="YnH-9b-mXX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-869.46564885496184" y="14.788732394366198"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
